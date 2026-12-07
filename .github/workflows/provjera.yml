@@ -1,5 +1,6 @@
 name: Sedmica 03 - politika
 on:
+  pull_request:
   workflow_dispatch:
 permissions:
   contents: read
