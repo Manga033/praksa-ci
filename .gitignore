@@ -1,0 +1,5 @@
+rad/
+radna-kopija*/
+*.pem
+*tokens*.json
+__pycache__/
